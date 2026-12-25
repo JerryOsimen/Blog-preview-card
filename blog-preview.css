@@ -1,0 +1,16 @@
+*{box-sizing: border-box; }
+body{margin:0; padding:0; background:hsl(47, 88%, 63%); min-height:100vh; display:flex; align-items:center; justify-content: center;  font-family: "Figtree", sans-serif;}
+article{background:white; max-width:350px; border:1px solid black; box-shadow: 7px 8px 0px 1px; border-radius: 15px;}
+header{display:flex; justify-content:center; align-items:center; padding:10px 0 25px 0}
+header img{max-width:310px; height:200px; border-radius:10%;}
+.cent-cont{padding:0 18px}
+.learn{background:hsl(47, 88%, 63%); display:inline; padding:10px 15px; border-radius: 5px; font-weight: 800;}
+.p1{font-weight: 500; padding-top:15px}
+.cent-cont h1{font-size: 22px}
+.cent-cont h1:active{color:hsl(47, 88%, 63%); cursor:pointer}
+footer {display: flex; align-items:center; gap:15px; padding:20px}
+footer img{max-width:40px; height:40px}
+footer p{text-transform: capitalize; font-weight:800; }
+
+
+
